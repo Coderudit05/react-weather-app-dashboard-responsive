@@ -1,0 +1,2 @@
+export const useWeather = () => {}; // this fill will help us to create a custom hook for weather data management 
+// matlab ki hum isme API calls aur state management ka logic likhenge taaki humare components clean rahe
